@@ -1,0 +1,9 @@
+upstream/
+notes/
+.venv/
+__pycache__/
+.pytest_cache/
+actions_log.jsonl
+*.tmp
+*.zip
+.ruff_cache/
